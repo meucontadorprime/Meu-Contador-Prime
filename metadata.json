@@ -1,0 +1,7 @@
+{
+  "name": "Finanças em Par - Mobile",
+  "description": "Gestão financeira compartilhada para casais com sincronização e notificações em tempo real.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

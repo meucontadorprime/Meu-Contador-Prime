@@ -1,0 +1,19 @@
+
+{
+  "name": "Finanças em Par",
+  "short_name": "FinançasPar",
+  "description": "Gestão financeira compartilhada para casais.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#4f46e5",
+  "theme_color": "#4f46e5",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2845/2845867.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
